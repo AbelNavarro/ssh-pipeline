@@ -26,7 +26,7 @@ inputs:
     required: false
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/abelnavarro/ssh-pipeline@sha256:ccd9495735a1e5301d4453585ccbfa01e6a4ebde691d537655eaba2dccbc7edd'
+  image: 'docker://ghcr.io/abelnavarro/ssh-pipeline@sha256:b76f43391272f7d117b0cd988a6ba62b02e418e91fc26972180fb5f961a6fc2f'
 branding:
   icon: 'terminal'
   color: 'gray-dark'
